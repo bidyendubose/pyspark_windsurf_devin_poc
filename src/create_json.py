@@ -3,7 +3,7 @@ import json
 from pathlib import Path
 from src.utils import read_lines
 
-
+hello
 def main(input_path: str, output_path: str):
     lines = read_lines(input_path)
     records = [{"id": i + 1, "text": line} for i, line in enumerate(lines)]
